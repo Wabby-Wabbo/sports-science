@@ -1,0 +1,5 @@
+﻿# 本地敏感/大文件（不推送）
+source/token.txt
+sources-library/books-extracted/
+*.part
+__pycache__/

@@ -10,7 +10,6 @@
 | 创作者 | 平台/链接 | 粉丝 | 内容特点 |
 |---|---|---|---|
 | 凯圣王 | [B站](https://space.bilibili.com/2100737396/video) / [抖音](https://www.douyin.com/user/MS4wLjABAAAAjnKGbRiPmA8tqEn8WAWSqr89M7HQhpxsJdXdgM6bebf2c9pxX4GRBWG9I6GmppEA) | 85万/135万 | 卧推系列、动作详解、增肌、三分化、功能训练（推荐） |
-| 好人松松 | [B站](https://space.bilibili.com/2078781964/video) | 41万 | 增肌减脂、饮食训练解剖科普 |
 | 帅soserious | [B站](https://space.bilibili.com/66391032/video) / [YouTube](https://www.youtube.com/@shuaisoserious/videos) | 412万/143万 | 系统健身科普 |
 | 卓叔增重 | [B站](https://space.bilibili.com/22423090/video) | 189万 | 瘦子增肌 |
 | 闫帅奇 | [B站](https://space.bilibili.com/434378423/video) | 242万 | 增肌训练 |
@@ -51,8 +50,8 @@
 | 耐力跑的生理学（Dr. Cailbhe Doherty 讲座） | [BV1cwfZB5E3e](https://www.bilibili.com/video/BV1cwfZB5E3e/) | 能量系统/VO2max/乳酸阈值/疲劳 |
 | 马拉松防跑崩：t阈值配速耐久度（Conner Mantz） | [BV1VFSgzoERH](https://www.bilibili.com/zh-Hans/video/BV1VFSgzoERH/) | 马拉松阈值训练 |
 | 从零开始的新手健身入门指南 | [BV1wXC9zUEXw](https://www.bilibili.com/video/BV1wXC9zUEXw/) | 营养代谢/肌肉流失/神经疲劳 |
-| 《健身新手的训练完全手册》好人松松 | [BV1Hk4y187jF](https://www.bilibili.com/video/BV1Hk4y187jF) | 训练体系 |
-| 《健身新手的减肥减脂完全手册》好人松松 | [BV1AM411r7z3](https://www.bilibili.com/video/BV1AM411r7z3/) | 减脂体系 |
+| 《健身新手的训练完全手册》 | [BV1Hk4y187jF](https://www.bilibili.com/video/BV1Hk4y187jF) | 训练体系 |
+| 《健身新手的减肥减脂完全手册》 | [BV1AM411r7z3](https://www.bilibili.com/video/BV1AM411r7z3/) | 减脂体系 |
 | 生活化减脂：从理论到案例 | [BV1794y1a7y4](https://www.bilibili.com/video/BV1794y1a7y4/) | 减脂 |
 | 运动基础科学-肌肉系统（Mike Tyler） | [BV1j64y187pC](https://www.bilibili.com/video/BV1j64y187pC) | 肌肉系统 |
 
